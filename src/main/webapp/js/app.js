@@ -76,12 +76,10 @@ function cargarPedidos() {
 
         html += '<div class="pedido-card">';
 
-        // Avatar
         html += '<div class="pedido-avatar" style="background:' + getColorAvatar(p.cliente) + '">';
         html += getInicial(p.cliente);
         html += '</div>';
 
-        // Info
         html += '<div class="pedido-info">';
         html += '<div class="pedido-nombre">' + p.cliente + '</div>';
         html += '<div class="pedido-meta">';
@@ -91,7 +89,6 @@ function cargarPedidos() {
         html += '</div>';
         html += '</div>';
 
-        // Acciones
         html += '<div class="pedido-acciones">';
         html += '<select id="delivery' + p.id + '" class="select-delivery">';
         html += '<option>Lucas</option>';
